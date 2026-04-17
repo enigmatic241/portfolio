@@ -63,7 +63,7 @@ export const profile = {
 };
 
 export const stats: Stat[] = [
-    { label: 'Years of Experience', value: '4', suffix: '+' },
+    { label: 'Years of Experience', value: '3', suffix: '+' },
     { label: 'Systems Built', value: '15', suffix: '+' },
     { label: 'Awards Won', value: '3' },
     { label: 'Efficiency Gained', value: '80', suffix: '%' },
