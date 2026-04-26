@@ -163,10 +163,9 @@ export function ThemeToggle() {
             aria-label="Toggle theme"
         >
             <motion.div
-                layout
+                animate={{ x: dark ? 28 : 0 }}
                 transition={{ type: 'spring', stiffness: 500, damping: 35 }}
-                className={`w-5 h-5 rounded-full flex items-center justify-center ${dark ? 'bg-indigo-500 translate-x-7' : 'bg-amber-400 translate-x-0'
-                    }`}
+                className={`w-5 h-5 rounded-full flex items-center justify-center ${dark ? 'bg-indigo-500' : 'bg-amber-400'}`}
             >
                 {dark
                     ? <Moon size={11} className="text-white" />
