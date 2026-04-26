@@ -58,7 +58,7 @@ export const profile = {
         'Senior Software Engineer at nference with expertise in scalable backend systems, enterprise authentication, AI agents, RAG pipelines, full-stack platforms, and data-intensive applications. Passionate about crafting systems that are as elegant as they are powerful.',
     email: 'mrigank.mourya@gmail.com',
     linkedin: 'https://linkedin.com/in/mrigank-mourya',
-    github: 'https://github.com/mrigank-mourya',
+    github: 'https://github.com/enigmatic241',
     location: 'Bengaluru, India',
 };
 
